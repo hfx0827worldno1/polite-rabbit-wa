@@ -61,7 +61,7 @@ open /Applications/礼貌兔兔.app
 
 > 完整文档与打包命令见：[`chrome/README.md`](chrome/README.md)
 
-1. **30 秒装好**：从右侧 **Releases（`chrome-v1.0.0`）** 下载 `礼貌兔兔_Chrome扩展版_v1.0.0.zip` 并解压成普通文件夹 → 浏览器打开 `chrome://extensions`（Edge 打开 `edge://extensions`）→ 开右上角「开发者模式」→ 点「加载已解压的扩展程序」选中解压后的文件夹。
+1. **30 秒装好**：从右侧 **Releases（`chrome-v1.0.0`）** 下载 `PoliteRabbit-Chrome-v1.0.0.zip` 并解压成普通文件夹 → 浏览器打开 `chrome://extensions`（Edge 打开 `edge://extensions`）→ 开右上角「开发者模式」→ 点「加载已解压的扩展程序」选中解压后的文件夹。
 2. **填 Key 与日常用法**：点工具栏兔兔图标贴入免费 Key → 点「测试 API 连通性」变绿自动保存；网页划词先出小兔兔点击看大白话，输入框按 `Alt+Enter`（Mac 为 `Option+Enter`）换英文，结果卡支持一键切「自然 / 温和 / 直接」3 语气与免费微软 Edge 拟人语音朗读，WhatsApp 网页版自动翻来信。
 
 | 网页划词 + WhatsApp 自动译文 + 三语气浮窗 | 30 秒加载指引 + 扩展设置弹窗 |
