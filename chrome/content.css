@@ -1,0 +1,38 @@
+.pr-wa {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  box-sizing: border-box !important;
+  margin: 4px 8px 6px !important;
+  padding: 6px 8px !important;
+  border-radius: 10px !important;
+  background: #e7f8ee !important;
+  color: #14532d !important;
+  max-width: calc(100% - 16px) !important;
+  font: 12.5px/1.45 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif !important;
+  user-select: text !important;
+}
+.pr-wa-text {
+  flex: 1 1 auto !important;
+  margin: 0 !important;
+  color: #14532d !important;
+  white-space: pre-wrap !important;
+  word-break: break-word !important;
+}
+.pr-wa-actions { display: flex !important; gap: 4px !important; flex: none !important; }
+.pr-speak {
+  width: 26px !important;
+  height: 26px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: #fff !important;
+  color: #0c7a40 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+}
+.pr-speak.is-on { background: #12a15a !important; color: #fff !important; }
+.pr-speak svg { width: 15px !important; height: 15px !important; display: block !important; }
+.pr-hint { font-size: 12px !important; color: #9f3b32 !important; }
